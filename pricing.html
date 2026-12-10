@@ -1,0 +1,297 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing | EcoRide</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+
+        <a href="index.html" class="logo">ECO<span>RIDE</span>.</a>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="scooters.html">Scooters</a>
+            <a href="pricing.html">Pricing</a>
+            <a href="how-it-works.html">How It Works</a>
+            <a href="locations.html">Locations</a>
+            <a href="offers.html">Offers</a>
+            <a href="safety.html">Safety</a>
+            <a href="faqs.html">FAQs</a>
+            <a href="reviews.html">Reviews</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <a href="booking.html" class="nav-button">Book a Ride →</a>
+
+    </header>
+
+
+    <!-- PRICING HERO -->
+    <section class="pricing-hero">
+
+        <p class="section-tag">SIMPLE & TRANSPARENT PRICING</p>
+
+        <h1>Affordable Rides.<br><span>Smarter Journeys.</span></h1>
+
+        <p>
+            Enjoy convenient campus transportation
+            with simple, student-friendly rental rates.
+        </p>
+
+    </section>
+
+
+    <!-- PRICING CARDS -->
+    <section class="pricing-section section-padding">
+
+        <div class="section-heading">
+
+            <p class="section-tag">OUR RENTAL RATES</p>
+
+            <h2>Choose Your <span>Ride Plan</span></h2>
+
+            <p>Pay according to the time you use your scooter.</p>
+
+        </div>
+
+
+        <div class="pricing-grid">
+
+            <div class="price-card">
+
+                <div class="price-icon">🛴</div>
+
+                <h3>Quick Ride</h3>
+
+                <p class="price-description">
+                    Perfect for short campus trips.
+                </p>
+
+                <h2>Rs. 50 <span>/ 10 min</span></h2>
+
+                <ul>
+                    <li>✓ 10 minutes of riding</li>
+                    <li>✓ Affordable rental</li>
+                    <li>✓ Campus transportation</li>
+                    <li>✓ Easy booking</li>
+                </ul>
+
+                <a href="booking.html" class="price-button">
+                    Book Now →
+                </a>
+
+            </div>
+
+
+            <div class="price-card popular-price">
+
+                <span class="popular-label">POPULAR CHOICE</span>
+
+                <div class="price-icon">⚡</div>
+
+                <h3>Standard Ride</h3>
+
+                <p class="price-description">
+                    Ideal for travelling between buildings.
+                </p>
+
+                <h2>Rs. 100 <span>/ 20 min</span></h2>
+
+                <ul>
+                    <li>✓ 20 minutes of riding</li>
+                    <li>✓ Convenient campus travel</li>
+                    <li>✓ Easy booking</li>
+                    <li>✓ Affordable pricing</li>
+                </ul>
+
+                <a href="booking.html" class="price-button">
+                    Book Now →
+                </a>
+
+            </div>
+
+
+            <div class="price-card">
+
+                <div class="price-icon">🌿</div>
+
+                <h3>Extended Ride</h3>
+
+                <p class="price-description">
+                    For longer campus journeys.
+                </p>
+
+                <h2>Rs. 150 <span>/ 30 min</span></h2>
+
+                <ul>
+                    <li>✓ 30 minutes of riding</li>
+                    <li>✓ Longer rental duration</li>
+                    <li>✓ Convenient transportation</li>
+                    <li>✓ Easy booking</li>
+                </ul>
+
+                <a href="booking.html" class="price-button">
+                    Book Now →
+                </a>
+
+            </div>
+
+        </div>
+
+        <p class="pricing-note">
+            *Pricing is based on Rs. 50 per 10 minutes.
+            Each additional 10-minute interval is charged separately.
+        </p>
+
+    </section>
+
+
+    <!-- PRICE CALCULATOR -->
+    <section class="calculator-section section-padding">
+
+        <div class="calculator-content">
+
+            <p class="section-tag">PLAN YOUR JOURNEY</p>
+
+            <h2>Calculate Your <span>Ride Cost.</span></h2>
+
+            <p>
+                Enter your expected riding duration
+                to calculate your estimated rental cost.
+            </p>
+
+        </div>
+
+
+        <div class="calculator-box">
+
+            <label for="rideMinutes">Select Riding Duration (Minutes)</label>
+
+            <input
+                type="number"
+                id="rideMinutes"
+                min="1"
+                max="480"
+                placeholder="Enter minutes">
+
+            <button type="button" id="calculatePrice">
+                Calculate Price
+            </button>
+
+            <div class="calculator-result" id="calculatorResult">
+
+                <p>Your Estimated Cost</p>
+
+                <h2 id="totalPrice">Rs. 0</h2>
+
+                <span id="totalDuration">
+                    Enter your riding duration above.
+                </span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FAQ -->
+    <section class="pricing-faq section-padding">
+
+        <div class="section-heading">
+
+            <p class="section-tag">PRICING INFORMATION</p>
+
+            <h2>Frequently Asked <span>Questions</span></h2>
+
+        </div>
+
+        <div class="pricing-faq-list">
+
+            <details>
+                <summary>How much does a scooter cost?</summary>
+                <p>Our proposed rental rate is Rs. 50 for every 10 minutes.</p>
+            </details>
+
+            <details>
+                <summary>Can I rent a scooter for 15 minutes?</summary>
+                <p>Yes. Rental charges are calculated in 10-minute intervals, so 15 minutes costs Rs. 100.</p>
+            </details>
+
+            <details>
+                <summary>Can I rent a scooter for 30 minutes?</summary>
+                <p>Yes. A 30-minute rental costs Rs. 150.</p>
+            </details>
+
+            <details>
+                <summary>How do I book a scooter?</summary>
+                <p>Visit our booking page, enter your details and submit a booking request.</p>
+            </details>
+
+        </div>
+
+    </section>
+
+
+    <!-- CTA -->
+    <section class="cta-section">
+
+        <p class="section-tag">READY TO RIDE?</p>
+
+        <h2>Book Your EcoRide Today.</h2>
+
+        <p>Convenient campus travel starts with one simple booking.</p>
+
+        <a href="booking.html" class="primary-button">Book Your Ride →</a>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <div>
+                <a href="index.html" class="logo">ECO<span>RIDE</span>.</a>
+                <p>Smart, affordable and sustainable campus transportation.</p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="scooters.html">Scooters</a>
+                <a href="pricing.html">Pricing</a>
+            </div>
+
+            <div>
+                <h3>Information</h3>
+                <a href="safety.html">Safety</a>
+                <a href="faqs.html">FAQs</a>
+                <a href="reviews.html">Reviews</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            <p>© 2026 EcoRide. All Rights Reserved.</p>
+            <p>Designed for smarter campus mobility.</p>
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
