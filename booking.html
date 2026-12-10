@@ -1,0 +1,158 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book a Ride | EcoRide</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <a href="index.html" class="logo">Eco<span>Ride</span></a>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="scooters.html">Scooters</a>
+            <a href="pricing.html">Pricing</a>
+            <a href="how-it-works.html">How It Works</a>
+            <a href="booking.html">Booking</a>
+            <a href="locations.html">Locations</a>
+            <a href="offers.html">Offers</a>
+            <a href="safety.html">Safety</a>
+            <a href="faqs.html">FAQs</a>
+            <a href="reviews.html">Reviews</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <a href="booking.html" class="nav-button">Book Now</a>
+    </header>
+
+    <!-- Hero -->
+    <section class="booking-hero">
+        <span class="section-tag">Easy Booking</span>
+        <h1>Book Your <span>EcoRide</span></h1>
+        <p>Complete the form below to request your campus scooter booking.</p>
+    </section>
+
+    <!-- Booking Form -->
+    <section class="booking-section">
+        <div class="booking-container">
+
+            <div class="booking-info">
+                <span class="section-tag">Your Journey Starts Here</span>
+                <h2>Ride Smart. Ride Green.</h2>
+                <p>
+                    Fill in your details and select your preferred scooter.
+                    Our proposed campus rental service makes short journeys
+                    simple and convenient.
+                </p>
+
+                <div class="booking-detail">
+                    <span>🛴</span>
+                    <div>
+                        <h3>Choose Your Scooter</h3>
+                        <p>Select the scooter that suits you.</p>
+                    </div>
+                </div>
+
+                <div class="booking-detail">
+                    <span>⏱️</span>
+                    <div>
+                        <h3>Flexible Duration</h3>
+                        <p>Choose how long you need your ride.</p>
+                    </div>
+                </div>
+
+                <div class="booking-detail">
+                    <span>💰</span>
+                    <div>
+                        <h3>Affordable Pricing</h3>
+                        <p>Only Rs. 50 per 10-minute interval.</p>
+                    </div>
+                </div>
+            </div>
+
+            <form class="booking-form" id="bookingForm">
+
+                <h2>Booking Details</h2>
+
+                <label for="customerName">Full Name</label>
+                <input type="text" id="customerName"
+                    placeholder="Enter your full name" required>
+
+                <label for="studentEmail">Email Address</label>
+                <input type="email" id="studentEmail"
+                    placeholder="Enter your email" required>
+
+                <label for="studentId">Student ID</label>
+                <input type="text" id="studentId"
+                    placeholder="Enter your student ID" required>
+
+                <label for="scooterType">Select Scooter</label>
+                <select id="scooterType" required>
+                    <option value="">Choose a scooter</option>
+                    <option value="EcoRide Urban">EcoRide Urban</option>
+                    <option value="EcoRide Comfort">EcoRide Comfort</option>
+                    <option value="EcoRide Mini">EcoRide Mini</option>
+                </select>
+
+                <label for="pickupLocation">Pickup Location</label>
+                <select id="pickupLocation" required>
+                    <option value="">Select campus building</option>
+                    <option value="Building 1">Building 1</option>
+                    <option value="Building 2">Building 2</option>
+                    <option value="Building 3">Building 3</option>
+                    <option value="Building 4">Building 4</option>
+                    <option value="Building 5">Building 5</option>
+                </select>
+
+                <label for="rideDuration">Rental Duration (Minutes)</label>
+                <input type="number" id="rideDuration"
+                    min="1" max="480" placeholder="e.g. 20" required>
+
+                <div class="booking-price">
+                    <span>Estimated Price</span>
+                    <strong id="bookingPrice">Rs. 0</strong>
+                    <small id="bookingPriceNote">Rs. 50 per 10 minutes</small>
+                </div>
+
+                <button type="submit" class="primary-button booking-submit">
+                    Submit Booking Request
+                </button>
+
+                <p id="bookingMessage" class="booking-message"
+                    aria-live="polite"></p>
+
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div>
+                <a href="index.html" class="logo">Eco<span>Ride</span></a>
+                <p>Smart, simple and sustainable campus mobility.</p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <a href="about.html">About Us</a>
+                <a href="scooters.html">Our Scooters</a>
+                <a href="pricing.html">Pricing</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+
+        <div class="copyright">
+            <p>© 2026 EcoRide. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
